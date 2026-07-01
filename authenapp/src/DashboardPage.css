@@ -1,0 +1,152 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  background: #1e2937;
+  color: white;
+  padding: 20px 0;
+  position: fixed;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.logo {
+  padding: 0 20px 30px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #60a5fa;
+  border-bottom: 1px solid #334155;
+  margin-bottom: 30px;
+}
+
+.profile {
+  text-align: center;
+  padding: 0 20px;
+  margin-bottom: 40px;
+}
+
+.profile-img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  border: 3px solid #3b82f6;
+  margin-bottom: 12px;
+}
+
+.profile h3 {
+  margin: 8px 0 4px;
+  font-size: 18px;
+}
+
+/* Menu */
+.menu {
+  list-style: none;
+  padding: 0 10px;
+}
+
+.menu li {
+  padding: 14px 20px;
+  margin: 4px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu li:hover,
+.menu .active {
+  background: #3b82f6;
+  color: white;
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 280px;
+  flex: 1;
+  padding: 40px 50px;
+}
+
+.welcome-section h1 {
+  font-size: 32px;
+  color: #1e2937;
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: #64748b;
+  font-size: 18px;
+}
+
+/* Stats Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 32px 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.2s;
+}
+.sidebar {
+  width: 280px;
+  background: #1e2937;
+  color: white;
+  height: 100vh;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  overflow-y: auto;
+}
+
+.logo, .profile {
+  flex-shrink: 0;   /* ما يتقلصش */
+}
+
+.menu {
+  list-style: none;
+  padding: 0 10px;
+  flex: 1;               /* يأخذ المساحة المتبقية */
+  margin-bottom: 20px;
+}
+
+.sidebar-footer {
+  flex-shrink: 0;
+  padding: 0 20px 30px;
+  margin-top: auto;      /* يدفع الزر للأسفل */
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 14px 20px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+.stat-card:nth-child(1) h2 { color: #2563eb; }
+.stat-card:nth-child(2) h2 { color: #16a34a; }
+.stat-card:nth-child(3) h2 { color: #f97316; }
